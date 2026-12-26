@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<gameList>
+  <game>
+    <path>./Tiny Bunny.sh</path>
+    <name>Tiny Bunny</name>
+    <desc>A non-linear horror visual novel: Anton moves to a remote town surrounded by forest, where children go missing. Branching plot, 20 endings, hand-drawn black-and-white art.</desc>
+    <releasedate>20251205T000000</releasedate>
+    <developer>Saikono, Sokar</developer>
+    <publisher>Saikono</publisher>
+    <genre>Visual Novel</genre>
+    <image>./tinybunny/cover.png</image>
+  </game>
+</gameList>

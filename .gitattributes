@@ -1,0 +1,17 @@
+# Files that ship to the handheld must stay LF.
+* text=auto
+*.sh text eol=lf
+*.py text eol=lf
+*.rpy text eol=lf
+*.gptk text eol=lf
+*.gptk2 text eol=lf
+*.txt text eol=lf
+*.json text eol=lf
+*.xml text eol=lf
+*.md text eol=lf
+*.gitignore text eol=lf
+*.gitattributes text eol=lf
+*.png binary
+*.jpg binary
+*.ini text eol=lf
+LICENSE text eol=lf

@@ -1,0 +1,18 @@
+# Game data and downloaded runtimes never go into the repository.
+build/
+dist/
+port/tinybunny/game/*
+!port/tinybunny/game/README.txt
+
+# Written on the handheld at run time (mirrors EverPort's rules).
+port/tinybunny/renpy/
+port/tinybunny/conf/
+port/tinybunny/logs/
+port/tinybunny/*.rpyc
+port/tinybunny/log.txt
+
+# Python and OS leftovers.
+__pycache__/
+*.pyc
+Thumbs.db
+.DS_Store

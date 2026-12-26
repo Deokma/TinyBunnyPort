@@ -1,0 +1,41 @@
+{
+  "version": 4,
+  "name": "tinybunny.zip",
+  "items": [
+    "Tiny Bunny.sh",
+    "tinybunny/"
+  ],
+  "items_opt": [],
+  "attr": {
+    "title": "Tiny Bunny",
+    "porter": [
+      "Deokma"
+    ],
+    "desc": "A non-linear horror visual novel in a snowed-in forest town. Plays the Steam release (Ren'Py 8.4.0) with choices, 20 endings and full Russian voice acting.",
+    "desc_md": "A non-linear horror visual novel in a snowed-in forest town. Plays the Steam release (Ren'Py 8.4.0) with choices, 20 endings and full Russian voice acting.",
+    "inst": "Get the game on Steam. Copy the contents of its game folder into ports/tinybunny/game (leave out saves). The first start downloads the Ren'Py runtime through PortMaster.",
+    "inst_md": "Get the game on [Steam](https://store.steampowered.com/app/1421250/). Copy the contents of its `game` folder into `ports/tinybunny/game/` (leave out `saves`). The first start downloads the Ren'Py runtime through PortMaster.",
+    "genres": [
+      "visual novel",
+      "adventure"
+    ],
+    "image": null,
+    "rtr": false,
+    "exp": true,
+    "runtime": [
+      "renpy_8.3.4.squashfs"
+    ],
+    "store": [
+      {
+        "name": "Steam",
+        "url": "https://store.steampowered.com/app/1421250/"
+      }
+    ],
+    "availability": "paid",
+    "reqs": [],
+    "arch": [
+      "aarch64"
+    ],
+    "min_glibc": ""
+  }
+}

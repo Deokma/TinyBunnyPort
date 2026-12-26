@@ -1,0 +1,36 @@
+back = esc
+start = esc
+
+a = enter
+b = esc
+x = h
+y = tab
+
+l1 = pageup
+r1 = pagedown
+l2 = mouse_left
+r2 = lctrl
+
+up = up
+down = down
+left = left
+right = right
+
+left_analog_up = mouse_movement_up
+left_analog_down = mouse_movement_down
+left_analog_left = mouse_movement_left
+left_analog_right = mouse_movement_right
+l3 = mouse_left
+
+# Legacy gptokeyb can use only one analog stick as a relative mouse.
+# The separate gptokeyb2 profile supports either stick instead.
+r3 = mouse_right
+
+# Old builds use the divisor below; newer v1 builds use scaled radial.
+mouse_scale = 4096
+mouse_delay = 16
+deadzone_x = 2500
+deadzone_y = 2500
+deadzone_mode = scaled_radial
+deadzone = 2500
+deadzone_scale = 8
